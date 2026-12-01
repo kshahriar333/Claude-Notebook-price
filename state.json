@@ -1,6 +1,7 @@
 {
   "__meta__": {
     "warned": [
+      "blocked_Ryans",
       "listing_short"
     ]
   },
@@ -15,8 +16,8 @@
     "Ryans": {
       "price": 77500,
       "status": "BLOCKED",
-      "fails": 1,
-      "alerted": false,
+      "fails": 2,
+      "alerted": true,
       "sku_status": "UNVERIFIED"
     },
     "Star Tech": {
