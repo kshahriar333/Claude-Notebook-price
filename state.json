@@ -16,7 +16,7 @@
     "Ryans": {
       "price": 77500,
       "status": "BLOCKED",
-      "fails": 4,
+      "fails": 5,
       "alerted": true,
       "sku_status": "UNVERIFIED"
     },
@@ -28,11 +28,12 @@
       "sku_status": "VERIFIED"
     },
     "Techland": {
-      "price": 77500,
+      "price": 76500,
       "status": "OK",
       "fails": 0,
       "alerted": false,
-      "sku_status": "VERIFIED"
+      "sku_status": "VERIFIED",
+      "last_change": "2026-12-03"
     }
   },
   "https://www.ucc.com.bd/msi-vector-16-hx-ai-a2xwig-intel-core-ultra-9-275hx-rtx-5080-gaming-laptop?limit=100": {
