@@ -16,7 +16,7 @@
     "Ryans": {
       "price": 77500,
       "status": "BLOCKED",
-      "fails": 5,
+      "fails": 6,
       "alerted": true,
       "sku_status": "UNVERIFIED"
     },
