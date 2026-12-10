@@ -1,6 +1,8 @@
 {
   "__meta__": {
     "warned": [
+      "blocked_Ryans",
+      "blocked_Techland",
       "listing_short"
     ]
   },
@@ -14,10 +16,10 @@
     },
     "Ryans": {
       "price": 77500,
-      "status": "OK",
-      "fails": 0,
+      "status": "BLOCKED",
+      "fails": 1,
       "alerted": false,
-      "sku_status": "VERIFIED"
+      "sku_status": "UNVERIFIED"
     },
     "Star Tech": {
       "price": 77500,
@@ -28,10 +30,10 @@
     },
     "Techland": {
       "price": 75990,
-      "status": "OK",
-      "fails": 0,
+      "status": "BLOCKED",
+      "fails": 1,
       "alerted": false,
-      "sku_status": "VERIFIED",
+      "sku_status": "UNVERIFIED",
       "last_change": "2026-12-08"
     }
   },
