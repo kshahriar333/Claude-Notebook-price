@@ -14,10 +14,10 @@
     },
     "Ryans": {
       "price": 76000,
-      "status": "OK",
-      "fails": 0,
+      "status": "ERROR",
+      "fails": 1,
       "alerted": false,
-      "sku_status": "VERIFIED",
+      "sku_status": "UNVERIFIED",
       "last_change": "2026-12-12"
     },
     "Star Tech": {
