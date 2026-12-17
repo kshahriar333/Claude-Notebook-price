@@ -196,6 +196,13 @@
       "fails": 0,
       "alerted": false,
       "sku_status": "VERIFIED"
+    },
+    "Star Tech": {
+      "price": 87000,
+      "status": "OK",
+      "fails": 0,
+      "alerted": false,
+      "sku_status": "VERIFIED"
     }
   },
   "https://www.ucc.com.bd/acer-aspire-3-a325-53-i5-1334u-un34ysi024-laptop?limit=100": {
