@@ -29,10 +29,10 @@
     },
     "Techland": {
       "price": 75990,
-      "status": "OK",
-      "fails": 0,
+      "status": "BLOCKED",
+      "fails": 1,
       "alerted": false,
-      "sku_status": "VERIFIED",
+      "sku_status": "UNVERIFIED",
       "last_change": "2026-12-08"
     }
   },
