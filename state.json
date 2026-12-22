@@ -230,11 +230,12 @@
       "sku_status": "VERIFIED"
     },
     "Star Tech": {
-      "price": 71900,
+      "price": 72500,
       "status": "OK",
       "fails": 0,
       "alerted": false,
-      "sku_status": "VERIFIED"
+      "sku_status": "VERIFIED",
+      "last_change": "2026-12-22"
     }
   },
   "https://www.ucc.com.bd/acer-aspire-3-a324-53-core-3-100u-un34rsi01x-laptop?limit=100": {
