@@ -13,19 +13,20 @@
       "sku_status": "VERIFIED"
     },
     "Ryans": {
-      "price": 75990,
+      "price": 76900,
       "status": "OK",
       "fails": 0,
       "alerted": false,
       "sku_status": "VERIFIED",
-      "last_change": "2026-12-13"
+      "last_change": "2026-12-29"
     },
     "Star Tech": {
-      "price": 77500,
+      "price": 76900,
       "status": "OK",
       "fails": 0,
       "alerted": false,
-      "sku_status": "VERIFIED"
+      "sku_status": "VERIFIED",
+      "last_change": "2026-12-29"
     },
     "Techland": {
       "price": 75990,
@@ -221,11 +222,12 @@
   },
   "https://www.ucc.com.bd/acer-aspire-3-a325-53-i5-1334u-un34ysi024-laptop?limit=100": {
     "UCC": {
-      "price": 81900,
+      "price": 86900,
       "status": "OK",
       "fails": 0,
       "alerted": false,
-      "sku_status": "VERIFIED"
+      "sku_status": "VERIFIED",
+      "last_change": "2026-12-29"
     },
     "Star Tech": {
       "price": 85900,
