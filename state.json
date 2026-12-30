@@ -330,5 +330,41 @@
       "alerted": false,
       "sku_status": "VERIFIED"
     }
+  },
+  "https://www.ucc.com.bd/acer-aspire-15-as15-42-r7-7730u-un35msi02f-laptop?limit=100": {
+    "UCC": {
+      "price": 85000,
+      "status": "OK",
+      "fails": 0,
+      "alerted": false,
+      "sku_status": "UNVERIFIED"
+    }
+  },
+  "https://www.ucc.com.bd/acer-aspire-3-a325-53-i3-i3-1315u-un34ysi02m-laptop?limit=100": {
+    "UCC": {
+      "price": 68000,
+      "status": "OK",
+      "fails": 0,
+      "alerted": false,
+      "sku_status": "UNVERIFIED"
+    }
+  },
+  "https://www.ucc.com.bd/acer-aspire-15-as15-39-r5-3500u-un38bsi00a-laptop?limit=100": {
+    "UCC": {
+      "price": 63000,
+      "status": "OK",
+      "fails": 0,
+      "alerted": false,
+      "sku_status": "UNVERIFIED"
+    }
+  },
+  "https://www.ucc.com.bd/acer-aspire-15-as15-39-r3-3200u-un38bsi009-laptop?limit=100": {
+    "UCC": {
+      "price": 54500,
+      "status": "OK",
+      "fails": 0,
+      "alerted": false,
+      "sku_status": "UNVERIFIED"
+    }
   }
 }

@@ -334,5 +334,69 @@
     "active": true,
     "missing_runs": 0,
     "added": "2026-11-26"
+  },
+  {
+    "id": "https://www.ucc.com.bd/acer-aspire-15-as15-42-r7-7730u-un35msi02f-laptop?limit=100",
+    "name": "Acer Aspire 15 AS15-42-R7 (UN.35MSI.02F) Ryzen 7 7730U 8GB DDR4 3200MHz 512GB NVMe SSD 15.6 Inch FHD IPS 55Whr Pure Silver Backlit Laptop",
+    "sku": "UN.35MSI.02F",
+    "urls": {
+      "UCC": "https://www.ucc.com.bd/acer-aspire-15-as15-42-r7-7730u-un35msi02f-laptop?limit=100"
+    },
+    "searched": {
+      "Ryans": "2026-12-30",
+      "Star Tech": "2026-12-30",
+      "Techland": "2026-12-30"
+    },
+    "active": true,
+    "missing_runs": 0,
+    "added": "2026-12-30"
+  },
+  {
+    "id": "https://www.ucc.com.bd/acer-aspire-3-a325-53-i3-i3-1315u-un34ysi02m-laptop?limit=100",
+    "name": "Acer Aspire 3 A325-53-i3 (UN.34YSI.02M) Intel Core i3-1315U 8GB 3200MHz 512GB Gen3 NVMe SSD 15.6 Inch FHD IPS 55Whr Pure Silver Laptop",
+    "sku": "UN.34YSI.02M",
+    "urls": {
+      "UCC": "https://www.ucc.com.bd/acer-aspire-3-a325-53-i3-i3-1315u-un34ysi02m-laptop?limit=100"
+    },
+    "searched": {
+      "Ryans": "2026-12-30",
+      "Star Tech": "2026-12-30",
+      "Techland": "2026-12-30"
+    },
+    "active": true,
+    "missing_runs": 0,
+    "added": "2026-12-30"
+  },
+  {
+    "id": "https://www.ucc.com.bd/acer-aspire-15-as15-39-r5-3500u-un38bsi00a-laptop?limit=100",
+    "name": "Acer Aspire 15 AS15-39-R5 (UN.38BSI.00A) Ryzen 5 3500U 8GB DDR4 3200MHz 256GB NVMe SSD 15.6 Inch FHD IPS 38Whr Pure Silver Laptop",
+    "sku": "UN.38BSI.00A",
+    "urls": {
+      "UCC": "https://www.ucc.com.bd/acer-aspire-15-as15-39-r5-3500u-un38bsi00a-laptop?limit=100"
+    },
+    "searched": {
+      "Ryans": "2026-12-30",
+      "Star Tech": "2026-12-30",
+      "Techland": "2026-12-30"
+    },
+    "active": true,
+    "missing_runs": 0,
+    "added": "2026-12-30"
+  },
+  {
+    "id": "https://www.ucc.com.bd/acer-aspire-15-as15-39-r3-3200u-un38bsi009-laptop?limit=100",
+    "name": "Acer Aspire 15 AS15-39-R3 (UN.38BSI.009) Ryzen 3 3200U 8GB DDR4 3200MHz 256GB NVMe SSD 15.6 Inch FHD IPS 38Whr Pure Silver Laptop",
+    "sku": "UN.38BSI.009",
+    "urls": {
+      "UCC": "https://www.ucc.com.bd/acer-aspire-15-as15-39-r3-3200u-un38bsi009-laptop?limit=100"
+    },
+    "searched": {
+      "Ryans": "2026-12-30",
+      "Star Tech": "2026-12-30",
+      "Techland": "2026-12-30"
+    },
+    "active": true,
+    "missing_runs": 0,
+    "added": "2026-12-30"
   }
 ]
